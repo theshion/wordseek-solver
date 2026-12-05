@@ -5,3 +5,4 @@ en_50k.txt
 __pycache__/
 venv/
 .env
+exports/

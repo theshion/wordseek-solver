@@ -15,3 +15,10 @@ python wordseek_solver.py
 In the group: `.ws on`, `.ws new 5`, `.ws off`, `.ws status`, `.ws debug`.
 
 Never commit the `*.session` file — it is your Telegram login.
+
+## Export a group's messages
+```bash
+python export_chat.py @groupusername              # all messages -> exports/*.csv + .json
+python export_chat.py @group --since 2026-11-01   # only from a date
+python export_chat.py @group --limit 5000 --media # last 5000 + download media
+```
