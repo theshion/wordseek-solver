@@ -1,0 +1,7 @@
+*.session
+*.session-journal
+words_alpha.txt
+en_50k.txt
+__pycache__/
+venv/
+.env
